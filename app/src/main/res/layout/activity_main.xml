@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="8dp">
+
+    <TextView android:id="@+id/status" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Déconnecté" android:textStyle="bold" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnScan" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Scanner" />
+        <Button android:id="@+id/btnDisc" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Déconnecter" />
+    </LinearLayout>
+
+    <ListView android:id="@+id/list" android:layout_width="match_parent" android:layout_height="100dp" />
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnLock" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Verrou." />
+        <Button android:id="@+id/btnUnlock" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Déverr." />
+        <Button android:id="@+id/btnState" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="État" />
+        <Button android:id="@+id/btnScale" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:text="Poids" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText android:id="@+id/raw" android:layout_width="0dp" android:layout_weight="1"
+            android:layout_height="wrap_content" android:hint="Commande brute ex: 01 01"
+            android:singleLine="true" />
+        <Button android:id="@+id/btnRaw" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Envoyer" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/prox" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Proximité : --" />
+    <CheckBox android:id="@+id/chkAlert" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:checked="true" android:text="Alarme si la valise s'éloigne" />
+    <CheckBox android:id="@+id/chkShort" android:layout_width="wrap_content"
+        android:layout_height="wrap_content" android:text="Trames courtes (8 octets, ancien firmware)" />
+
+    <org.osmdroid.views.MapView android:id="@+id/map" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" />
+
+    <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="110dp">
+        <TextView android:id="@+id/log" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:textSize="11sp" android:fontFamily="monospace" />
+    </ScrollView>
+</LinearLayout>
